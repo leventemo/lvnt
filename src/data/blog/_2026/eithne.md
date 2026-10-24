@@ -1,7 +1,0 @@
-
-
-
-In 2012, I think, I was teaching English to international groups of teenagers in a summer school in small-town Sussex. We were doing writing that morning. I'd set up the task and told the group they had until the end of the class to get it done when the usual quiestions "Teacher, can we listen to music while doing writing?" and "Can I just quickly get my earphones from my room?" came up (not in class time, unfortunately, rooms are being cleaned right now).
-I didn't feel like listening to mainstream pop for an hour so I suggested hooking up my own iPod. I was listening to the then-new KAN album on the loop that summer so I thought that would do, if not played loudly. No unexpected volume changes, no lyrics to distract, why not.
-When students were handing in their work at the end, this German girl came up to me, drew me aside to say "And teacher, thank you for the music, it's beautiful."
-I'm passing her sentence on, to you Eithne, reinforced with my own gratitude. What a fruitful life of dedication! For years, I didn't even know all the Vallelies whose music I liked are one family really. And when I read about the Pipers Club, it all started to make sense and others found their places on my mental map too. For years, I didn't know you were there somewhere in the background behind those tunes, behind the phrasings that resonate with me. You'll be there when I pick up my instrument today. Thank you.
