@@ -60,6 +60,7 @@ description: "Tunes played at the Irish session in Fonó, Budapest."
 
 ## Slides
 
+- Cnoc Na gClarac
 - The Brosna #1/Denis Murphy’s/Dingle Regatta
 - Star Above The Garter/Johnny Mickey’s/Dingle Regatta
 - The Brosna #2/The Weavers/Danny Ab's

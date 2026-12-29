@@ -51,6 +51,7 @@ description: "Tunes I play."
 
 ## Slides
 
+- Didn't She Dance and Dance
 - Moss Murphy’s/_Coming through the Rye_/_John Joe Hartnett’s_
 - Cúil Aodha/O’Keefe’s/Kissed the Quaker’s Wife
 - Paddy Cronin’s/If I had a Wife
@@ -132,11 +133,11 @@ description: "Tunes I play."
 
 - Calum's Road
 
-## Assimetric
+## Asymmetric
 
-- _Marga's Moment_
+- Marga's Moment
 - _Wrong Foot Forward_
-- _Waterman's_
+- Waterman's
 - Macedonian Oro i
 - Macedonian Oro ii
 - Mabh Bán
